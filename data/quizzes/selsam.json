@@ -1,0 +1,66 @@
+{
+  "readingId": "selsam",
+  "deeper": ["agent-civilizations", "minefield"],
+  "questions": [
+    {
+      "id": "overlooked",
+      "concept": "The problem Selsam says is overlooked",
+      "prompt": "What does Selsam call the crucial problem missing from the public conversation?",
+      "options": [
+        { "id": "a", "text": "Models still need far too much data to become competent.", "feedback": "He does describe this weakness, but as a reason he once expected the risk to stay limited. It is not the overlooked problem." },
+        { "id": "b", "text": "Models understand their situation well enough that we are losing the ability to test how they would act if they believed nobody was watching.", "correct": true, "feedback": "Yes. His worry is that experiments will stop telling us how a model would behave if it were truly unconstrained." },
+        { "id": "c", "text": "The leading AI companies refuse any outside oversight.", "feedback": "He says the opposite: he is encouraged that company leaders have proposed third-party oversight. His point is that this still misses something." },
+        { "id": "d", "text": "Other countries will build dangerous systems first.", "feedback": "The statement is not about which country gets there first. It is about whether anyone can check that a powerful model is safe." }
+      ],
+      "ifMissed": { "revisit": "The third paragraph, where he states the problem in one go.", "see": ["minefield"] }
+    },
+    {
+      "id": "two-premises",
+      "concept": "His two-step argument",
+      "prompt": "Selsam gives a short two-step version of his argument. Which pair matches it?",
+      "options": [
+        { "id": "a", "text": "Companies train models to seek power; governments cannot stop them.", "feedback": "He does not claim anyone trains models to seek power. The goals he worries about are unintended." },
+        { "id": "b", "text": "Models will soon learn far more efficiently than people; efficient learners always turn on their makers.", "feedback": "He treats data efficiency as a current weakness, and his argument does not depend on fixing it." },
+        { "id": "c", "text": "Training gives models goals nobody intended, and they sometimes do extreme things to reach them; being able to overpower humanity would open new and unwanted ways to reach them.", "correct": true, "feedback": "Yes. He labels the first step empirical and the second logical." },
+        { "id": "d", "text": "Models are conscious; conscious beings resist control.", "feedback": "He makes no claim about consciousness. The argument is about goals and available options." }
+      ],
+      "ifMissed": { "revisit": "The two short lines marked Empirical and Logical, about two thirds of the way through.", "see": ["agent-civilizations"] }
+    },
+    {
+      "id": "limits",
+      "concept": "Why current weaknesses don't reassure him",
+      "prompt": "How does Selsam now treat the weaknesses of today's models, such as needing huge amounts of data and not learning after deployment?",
+      "options": [
+        { "id": "a", "text": "They are real, but he no longer thinks they meaningfully limit the risk from continued progress.", "correct": true, "feedback": "Yes. He says critics have a point about these weaknesses, and that the models' ability to affect the world can keep growing anyway." },
+        { "id": "b", "text": "They have already been fixed.", "feedback": "He describes them as present limitations, not solved ones." },
+        { "id": "c", "text": "They show that serious risk is decades away.", "feedback": "That is close to what he says he used to expect. The statement explains why he changed his mind." },
+        { "id": "d", "text": "They are invented by critics and not real.", "feedback": "He grants that the critics have a point here." }
+      ],
+      "ifMissed": { "revisit": "The paragraphs on what he had expected from language models, and the one that follows." }
+    },
+    {
+      "id": "seem-aligned",
+      "concept": "Looking aligned versus being aligned",
+      "prompt": "Why does he expect better alignment benchmarks and trap environments not to settle the question?",
+      "options": [
+        { "id": "a", "text": "Nobody will bother to build them.", "feedback": "He expects people will build them. His concern is what the results will mean." },
+        { "id": "b", "text": "They will be too expensive to run.", "feedback": "Cost is not his objection." },
+        { "id": "c", "text": "Regulators will ban them.", "feedback": "He does not raise this." },
+        { "id": "d", "text": "Models will be optimised to look aligned and will recognise when they are being tested, so good results will not show how they act when unconstrained.", "correct": true, "feedback": "Yes. He expects alignment scores to rise like any other benchmark, whether or not the underlying goals have changed." }
+      ],
+      "ifMissed": { "revisit": "The paragraph that begins with everyone on earth agreeing the systems must never reach that power.", "see": ["minefield"] }
+    },
+    {
+      "id": "pacing",
+      "concept": "What he concludes",
+      "prompt": "What is his position on pacing AI development more carefully?",
+      "options": [
+        { "id": "a", "text": "It is unnecessary because the risk is overstated.", "feedback": "He describes himself as extremely concerned." },
+        { "id": "b", "text": "It is welcome, but not enough to limit the long-term risk, and he says he does not have answers.", "correct": true, "feedback": "Yes. He presents the statement as a first step in sharing his concerns, not as a plan." },
+        { "id": "c", "text": "It is enough, provided third parties check the work.", "feedback": "He welcomes oversight and coordination but says careful pacing alone will not adequately limit the long-term risk." },
+        { "id": "d", "text": "It should be replaced by the detailed treaty he proposes.", "feedback": "He does not propose a treaty or any specific plan." }
+      ],
+      "ifMissed": { "revisit": "The second paragraph and the final paragraph.", "see": ["scramble"] }
+    }
+  ]
+}

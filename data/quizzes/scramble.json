@@ -1,0 +1,66 @@
+{
+  "readingId": "scramble",
+  "deeper": ["pacing-the-frontier", "seeking-stability", "dangerous-fiction"],
+  "questions": [
+    {
+      "id": "crisis",
+      "concept": "Crisis, not treaty negotiation",
+      "prompt": "Why does Wildeford compare the moment to the Cuban Missile Crisis and not to the Nuclear Non-Proliferation Treaty?",
+      "options": [
+        { "id": "a", "text": "Because he expects it to end in war.", "feedback": "The comparison is about how decisions get made, not about the outcome." },
+        { "id": "b", "text": "Because he expects a small group to make fast decisions with incomplete information, with no time for a years-long treaty process.", "correct": true, "feedback": "Yes. He notes the treaty took years to negotiate and implement, while the crisis lasted thirteen days." },
+        { "id": "c", "text": "Because the crisis involved more countries.", "feedback": "The number of countries is not his point." },
+        { "id": "d", "text": "Because treaties have never worked.", "feedback": "He does not dismiss treaties. His later phase looks like one. He just doesn't expect to start there." }
+      ],
+      "ifMissed": { "revisit": "The section comparing the two, near the start." }
+    },
+    {
+      "id": "pacing-meaning",
+      "concept": "What pacing means",
+      "prompt": "What does pacing mean in this essay?",
+      "options": [
+        { "id": "a", "text": "Stopping all AI development now.", "feedback": "He says explicitly that pacing is not about stopping now, and gives reasons in a footnote." },
+        { "id": "b", "text": "Matching China's speed exactly.", "feedback": "He wants the US to keep its lead while bringing China into a deal." },
+        { "id": "c", "text": "Slowing down at a later point, specifically before unconstrained recursive self-improvement.", "correct": true, "feedback": "Yes. He treats recursive self-improvement as the most likely route to systems that get beyond our ability to understand or control." },
+        { "id": "d", "text": "Releasing models on a fixed yearly schedule.", "feedback": "Nothing in the essay ties pacing to a release calendar." }
+      ],
+      "ifMissed": { "revisit": "The first item under the mechanics of Phase 1, and its footnote.", "see": ["pacing-the-frontier"] }
+    },
+    {
+      "id": "phase-one",
+      "concept": "What the interim deal is for",
+      "prompt": "What is Phase 1, the interim deal, for?",
+      "options": [
+        { "id": "a", "text": "Buying roughly three months with a rough deal, while the tools for a durable one are built.", "correct": true, "feedback": "Yes. He argues for a minimum workable deal first, with a large government effort on verification during the time it buys." },
+        { "id": "b", "text": "Permanently banning superintelligence.", "feedback": "His final phase is safe superintelligence, if people want it." },
+        { "id": "c", "text": "Giving Congress time to pass a full treaty first.", "feedback": "He expects Phase 1 to rely mainly on executive action, with Congress possibly involved later." },
+        { "id": "d", "text": "Letting companies decide for themselves.", "feedback": "The charter is voluntary, but it sits inside a government-led deal with mutual verification." }
+      ],
+      "ifMissed": { "revisit": "The section setting out the scramble and the three phases." }
+    },
+    {
+      "id": "verification",
+      "concept": "How the deal would be checked early on",
+      "prompt": "During the scramble, how does he expect compliance to be checked?",
+      "options": [
+        { "id": "a", "text": "With new cryptographic proof-of-training schemes.", "feedback": "He lists these among the things that can wait, because the government will not trust them on day one." },
+        { "id": "b", "text": "By trusting each company's own reports.", "feedback": "The charter he describes has companies verifying each other and the government checking too." },
+        { "id": "c", "text": "It cannot be checked at all.", "feedback": "He thinks it can be, roughly, because only a few data centers could run the relevant training." },
+        { "id": "d", "text": "With tools the government already trusts, such as intelligence services, satellites and inspections, focused on the few data centers able to run the largest training runs.", "correct": true, "feedback": "Yes. His phrase is going into the scramble with the verification you have." }
+      ],
+      "ifMissed": { "revisit": "The verification item under the mechanics of Phase 1.", "see": ["minefield"] }
+    },
+    {
+      "id": "priorities",
+      "concept": "What he thinks people should work on now",
+      "prompt": "What does he say the verification and security community should prioritise now?",
+      "options": [
+        { "id": "a", "text": "High-assurance hardware mechanisms, because they take longest.", "feedback": "He argues these can mostly wait, since they will be far better funded once a deal is under way." },
+        { "id": "b", "text": "Work that could be used and trusted during the scramble, such as ready-to-use monitoring, mapping existing tools, and the mechanics of a deal.", "correct": true, "feedback": "Yes. His reasoning is that everything after the scramble will be better resourced than everything before it. Note that a commenter on the post questions this ordering." },
+        { "id": "c", "text": "Nothing, until a president asks.", "feedback": "His argument is that what exists when the scramble starts decides how well it goes." },
+        { "id": "d", "text": "Persuading the public to support a pause today.", "feedback": "He says there is no political will for pausing now and does not recommend campaigning for it." }
+      ],
+      "ifMissed": { "revisit": "The sections on what verification work is focused on and on what to do." }
+    }
+  ]
+}

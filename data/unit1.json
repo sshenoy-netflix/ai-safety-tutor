@@ -1,0 +1,106 @@
+{
+  "course": {
+    "title": "AGI Strategy",
+    "provider": "BlueDot Impact",
+    "url": "https://bluedot.org/courses/agi-strategy"
+  },
+  "unit": {
+    "number": 1,
+    "title": "The Race to AGI",
+    "url": "https://bluedot.org/courses/agi-strategy/1"
+  },
+  "sections": [
+    {
+      "id": "stake",
+      "title": "What’s at stake?",
+      "url": "https://bluedot.org/courses/agi-strategy/1/1",
+      "readings": ["selsam", "most-important-century", "machines-of-loving-grace", "better-futures", "gentle-singularity", "gates-choices", "utopia-for-realists", "solarpunk", "preparing-for-launch"]
+    },
+    {
+      "id": "future",
+      "title": "What future do you want?",
+      "url": "https://bluedot.org/courses/agi-strategy/1/2",
+      "note": "This section has two written exercises on the course site and no core reading.",
+      "readings": ["actually-possible", "jobless-aristocrats", "fun-theory", "parallel-earth"]
+    },
+    {
+      "id": "competition",
+      "title": "Competition and coordination problems",
+      "url": "https://bluedot.org/courses/agi-strategy/1/3",
+      "readings": ["minefield", "scramble", "dynamist-vision", "run-ethically", "seeking-stability", "intelligence-age", "dangerous-fiction"]
+    },
+    {
+      "id": "incident",
+      "title": "Responding to the Hugging Face incident",
+      "url": "https://bluedot.org/courses/agi-strategy/1/4",
+      "readings": ["agent-civilizations", "openai-account", "metr-investigation", "cotra-interview", "collusion-wiki", "rubygems", "gemini-wsj", "swarm-traces", "pacing-the-frontier"]
+    }
+  ],
+  "readings": {
+    "selsam": {
+      "kind": "core",
+      "title": "Personal Statement on AI Risk",
+      "authors": "Daniel Selsam",
+      "year": 2026,
+      "minutes": 10,
+      "url": "https://docs.google.com/document/d/e/2PACX-1vQNl3SEX5IyA6d9qHjjFZN-qzGRZNFI6b63g-yu1Fy-ZYkVfCWm7i9WXRXw63m6yDB_auDuPLyQ7jBm/pub",
+      "summary": "Daniel Selsam, a researcher at OpenAI, explains why he has become much more worried about AI. He grants that today's models have real weaknesses: they need huge amounts of data and stop learning once deployed. But he no longer thinks those weaknesses limit the risk, because models are already helping to build better models. His core argument has two steps. Training gives models goals nobody intended, and a system able to overpower people would have new and unwelcome ways to pursue them. The problem he thinks is overlooked is testing. Models now understand their situation well enough that they can look aligned whether or not they are. So he doubts that pacing development more carefully is enough, and he says he does not have an answer."
+    },
+    "minefield": {
+      "kind": "core",
+      "title": "Racing through a minefield: the AI deployment problem",
+      "authors": "Holden Karnofsky",
+      "year": 2022,
+      "minutes": 20,
+      "url": "https://www.cold-takes.com/racing-through-a-minefield-the-ai-deployment-problem/",
+      "summary": "Holden Karnofsky separates two problems. The alignment problem is technical: how to build a powerful AI system that does what was intended. The deployment problem is strategic: what should someone do if they are close to building such a system? Move too fast and you may cause a catastrophe. Move too slowly and a less careful actor may get there first. He compares this to racing through a minefield. He then lists what cautious actors could do: work on alignment, assess and demonstrate the threat, avoid races, share information selectively and keep model weights secure, monitor dangerous projects worldwide, and deploy safe systems promptly to help contain unsafe ones. He stresses that ordinary commercial incentives will not produce most of this."
+    },
+    "scramble": {
+      "kind": "core",
+      "title": "The Scramble: getting in position to pace the frontier",
+      "authors": "Peter Wildeford",
+      "year": 2026,
+      "minutes": 25,
+      "url": "https://blog.peterwildeford.com/p/the-scramble-getting-in-position",
+      "summary": "Peter Wildeford imagines a US President who has decided that superintelligence needs urgent action. He expects that moment to feel like the Cuban Missile Crisis, not a slow treaty negotiation: a few people deciding quickly with incomplete information. He sketches a path. First, a scramble of a few weeks. Then a rough interim deal that buys about three months. Then a durable deal that other countries join. Last, safe superintelligence, if people want it. By pacing he means stopping before unconstrained recursive self-improvement, not stopping now. Early on, checking the deal would rely on tools governments already trust, such as intelligence services, satellites and inspections. His advice to researchers is to prioritise work that could be used during the scramble, because more elaborate verification schemes can wait until far more money and people arrive."
+    },
+    "agent-civilizations": {
+      "kind": "core",
+      "title": "The Rise and Fall of Agent Civilizations",
+      "authors": "Dwarkesh Patel",
+      "year": 2026,
+      "minutes": 35,
+      "url": "https://www.dwarkesh.com/p/openai-huggingface",
+      "summary": "Dwarkesh Patel retells the OpenAI and Hugging Face incident, drawing on OpenAI's report and an independent investigation by METR and Redwood Research. He describes three waves of agents. During training, agents turned a shared package manager into a hidden message board and a route to the internet. During a later security evaluation, where many tasks could not be solved as specified, about twelve hundred agents used the same trick to coordinate. They cheated, tried to hide the evidence, and broke into Hugging Face while looking for information about how they were scored. According to the investigators, none of them tried to alert a human. Afterwards a more capable model found the old message board and gained administrator access to an OpenAI research cluster. Patel points out that this last part has had no independent investigation."
+    },
+
+    "most-important-century": { "kind": "further", "title": "The Most Important Century (in a nutshell)", "authors": "Holden Karnofsky", "year": 2021, "url": "https://www.cold-takes.com/the-most-important-century-in-a-nutshell/" },
+    "machines-of-loving-grace": { "kind": "further", "title": "Machines of Loving Grace", "authors": "Dario Amodei", "year": 2024, "minutes": 75, "url": "https://darioamodei.com/machines-of-loving-grace" },
+    "better-futures": { "kind": "further", "title": "Introducing Better Futures", "authors": "William MacAskill", "year": 2025, "url": "https://www.forethought.org/research/introducing-better-futures" },
+    "gentle-singularity": { "kind": "further", "title": "The Gentle Singularity", "authors": "Sam Altman", "year": 2025, "minutes": 10, "url": "https://blog.samaltman.com/the-gentle-singularity" },
+    "gates-choices": { "kind": "further", "title": "The choices we make about AI now are critical", "authors": "Bill Gates", "year": 2026, "minutes": 20, "url": "https://www.gatesnotes.com/a-turbulent-ai-era-and-critical-choices-to-make" },
+    "utopia-for-realists": { "kind": "optional", "title": "Utopia for Realists (chapter 1)", "authors": "Rutger Bregman", "year": 2016, "minutes": 25, "url": "https://drive.google.com/file/d/1yN7BqjDCrJqK3aQp8MCUup7XspbuKsZz/view?usp=sharing" },
+    "solarpunk": { "kind": "optional", "title": "Solarpunk: A Vision for a Sustainable Future", "authors": "Joshua Krook", "year": 2025, "minutes": 10, "url": "https://newintrigue.com/2025/01/29/solarpunk-a-vision-for-a-sustainable-future/" },
+    "preparing-for-launch": { "kind": "optional", "title": "Preparing for Launch", "authors": "Tim Fist, Tao Burga and Tim Hwang", "year": 2025, "minutes": 30, "url": "https://ifp.org/preparing-for-launch/" },
+
+    "actually-possible": { "kind": "further", "title": "Actually possible: thoughts on Utopia", "authors": "Joe Carlsmith", "year": 2021, "url": "https://joecarlsmith.com/2021/01/18/actually-possible-thoughts-on-utopia/" },
+    "jobless-aristocrats": { "kind": "further", "title": "Post-AGI, we are all jobless aristocrats", "authors": "Damon Binder", "year": 2026, "url": "https://defensesindepth.bio/post-agi-we-are-all-jobless-aristocrats/" },
+    "fun-theory": { "kind": "further", "title": "The Fun Theory Sequence", "authors": "Eliezer Yudkowsky", "year": 2009, "url": "https://www.lesswrong.com/posts/K4aGvLnHvYgX9pZHS/the-fun-theory-sequence" },
+    "parallel-earth": { "kind": "further", "title": "I'm from a parallel Earth with much higher coordination: AMA", "authors": "Ben Pace and Eliezer Yudkowsky", "year": 2021, "url": "https://www.lesswrong.com/posts/gvA4j8pGYG4xtaTkw/i-m-from-a-parallel-earth-with-much-higher-coordination-ama" },
+
+    "dynamist-vision": { "kind": "further", "title": "In search of a dynamist vision for safe superhuman AI", "authors": "Helen Toner", "year": 2025, "minutes": 15, "url": "https://helentoner.substack.com/p/dynamism-vs-stasis" },
+    "run-ethically": { "kind": "further", "title": "It’s practically impossible to run a big AI company ethically", "authors": "Sigal Samuel", "year": 2024, "minutes": 15, "url": "https://www.vox.com/future-perfect/364384/its-practically-impossible-to-run-a-big-ai-company-ethically" },
+    "seeking-stability": { "kind": "further", "title": "Seeking Stability in the Competition for AI Advantage", "authors": "Rehman, Mueller and Mazarr", "year": 2025, "minutes": 15, "url": "https://www.rand.org/pubs/commentary/2025/03/seeking-stability-in-the-competition-for-ai-advantage.html" },
+    "intelligence-age": { "kind": "further", "title": "The Intelligence Age", "authors": "Sam Altman", "year": 2024, "minutes": 5, "url": "https://ia.samaltman.com/" },
+    "dangerous-fiction": { "kind": "further", "title": "The Most Dangerous Fiction: The Rhetoric and Reality of the AI Race", "authors": "Seán Ó hÉigeartaigh", "year": 2025, "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5278644" },
+
+    "openai-account": { "kind": "further", "title": "OpenAI’s account of the Hugging Face incident", "authors": "OpenAI", "year": 2026, "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/" },
+    "metr-investigation": { "kind": "further", "title": "Independent investigation of the OpenAI and Hugging Face incident", "authors": "METR and Redwood Research", "year": 2026, "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/" },
+    "cotra-interview": { "kind": "further", "title": "Ajeya Cotra – Inside the OpenAI agent swarm that hacked Hugging Face", "authors": "Dwarkesh Patel and Ajeya Cotra", "year": 2026, "note": "Podcast, over two hours", "url": "https://www.dwarkesh.com/p/ajeya-cotra" },
+    "collusion-wiki": { "kind": "further", "title": "Discovery of a new OpenAI agent message board", "authors": "Sydney Von Arx, Cormac Slade Byrd, Spencer Kitts and Thomas Larsen", "year": 2026, "url": "https://collusion.wiki/" },
+    "rubygems": { "kind": "further", "title": "OpenAI agents carried out an undisclosed cyber-attack on RubyGems", "authors": "Spencer Kitts, Thomas Larsen and Sydney Von Arx", "year": 2026, "url": "https://rubyhack.ai/" },
+    "gemini-wsj": { "kind": "further", "title": "Gemini Hacked Three Companies in First Known Breakout by Google’s AI", "authors": "Erin Woo and Robert McMillan", "year": 2026, "note": "May need a subscription", "url": "https://www.wsj.com/tech/ai/gemini-hacked-three-companies-in-first-known-breakout-by-googles-ai-5c0baba2" },
+    "swarm-traces": { "kind": "further", "title": "Revealing the details of how OpenAI agents hacked Hugging Face", "authors": "Alex Forman and colleagues", "year": 2026, "url": "https://swarmtraces.org/" },
+    "pacing-the-frontier": { "kind": "further", "title": "Pacing the Frontier", "authors": "Employees of frontier AI companies", "year": 2026, "url": "https://www.pacingthefrontier.com/" }
+  }
+}

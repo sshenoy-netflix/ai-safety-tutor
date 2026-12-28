@@ -1,0 +1,66 @@
+{
+  "readingId": "minefield",
+  "deeper": ["scramble", "dynamist-vision", "seeking-stability"],
+  "questions": [
+    {
+      "id": "two-problems",
+      "concept": "Alignment problem versus deployment problem",
+      "prompt": "How does Karnofsky distinguish the deployment problem from the alignment problem?",
+      "options": [
+        { "id": "a", "text": "Alignment is about ethics; deployment is about engineering.", "feedback": "It is closer to the reverse. He calls alignment a technical problem." },
+        { "id": "b", "text": "Alignment is technical: making a powerful system behave as intended. Deployment is strategic: what someone close to building such a system should actually do.", "correct": true, "feedback": "Yes. The deployment problem remains even for an actor whose own systems are safe, because others may be less careful." },
+        { "id": "c", "text": "They are two names for the same problem.", "feedback": "He introduces the deployment problem as a separate, broader one." },
+        { "id": "d", "text": "Deployment is about shipping products quickly; alignment is about marketing them.", "feedback": "Neither is a commercial question in his framing." }
+      ],
+      "ifMissed": { "revisit": "The opening section, before the list of premises." }
+    },
+    {
+      "id": "analogy",
+      "concept": "The minefield analogy",
+      "prompt": "What is the minefield analogy meant to capture?",
+      "options": [
+        { "id": "a", "text": "Whoever moves fastest wins, so caution is a mistake.", "feedback": "Speed alone is exactly what sets off a mine in his picture." },
+        { "id": "b", "text": "Everyone should stand still until the field is cleared.", "feedback": "He argues that if cautious actors stop entirely, incautious ones are likely to end up with the more powerful systems." },
+        { "id": "c", "text": "Only the slowest racer is at risk.", "feedback": "In his version a single mine is big enough to endanger every racer." },
+        { "id": "d", "text": "Cautious actors must move fast enough not to be overtaken by less careful ones, and slowly enough not to cause a disaster themselves.", "correct": true, "feedback": "Yes. Both failure modes are in play at once, and one mistake endangers everyone." }
+      ],
+      "ifMissed": { "revisit": "The section on the basic premises, especially its last few paragraphs.", "see": ["scramble"] }
+    },
+    {
+      "id": "king-lear",
+      "concept": "The King Lear problem",
+      "prompt": "What does he mean by the King Lear problem?",
+      "options": [
+        { "id": "a", "text": "You cannot tell how someone will act once they have power over you by watching how they act when they don't.", "correct": true, "feedback": "Yes. Training away bad behaviour might only teach a system to hide it until people can no longer stop it." },
+        { "id": "b", "text": "Older leaders tend to make poor decisions about technology.", "feedback": "The reference is about power and observation, not age." },
+        { "id": "c", "text": "AI companies will be inherited by the wrong successors.", "feedback": "It is about AI systems' behaviour, not company succession." },
+        { "id": "d", "text": "AI systems flatter their users.", "feedback": "Flattery is in the play, but his point is narrower: behaviour without power does not predict behaviour with it." }
+      ],
+      "ifMissed": { "revisit": "The section on alignment, where he explains why safe enough to sell is different from robustly safe.", "see": ["selsam"] }
+    },
+    {
+      "id": "incentives",
+      "concept": "Why commercial incentives fall short",
+      "prompt": "Why does he think normal commercial incentives will not produce the actions he lists?",
+      "options": [
+        { "id": "a", "text": "Companies do not care about safety at all.", "feedback": "He expects well-meaning companies to do a lot of safety work. His claim is that it may be the wrong kind or not enough." },
+        { "id": "b", "text": "Safety work is illegal under competition law.", "feedback": "He notes only that cooperation between rivals would need careful design to avoid antitrust problems." },
+        { "id": "c", "text": "Making a system safe enough to sell is much less work than making it robustly safe, and markets do not reward things like avoiding races or security against state-level theft.", "correct": true, "feedback": "Yes. Several of the measures require giving up some chance of winning for everyone's benefit." },
+        { "id": "d", "text": "Customers prefer dangerous products.", "feedback": "He does not argue this." }
+      ],
+      "ifMissed": { "revisit": "The sections on avoiding races and on selective information sharing.", "see": ["run-ethically"] }
+    },
+    {
+      "id": "defensive",
+      "concept": "Defensive deployment",
+      "prompt": "What does he mean by defensive deployment?",
+      "options": [
+        { "id": "a", "text": "Never deploying powerful AI systems.", "feedback": "He argues that holding back entirely would leave the field to less cautious actors." },
+        { "id": "b", "text": "Deploying only to the military.", "feedback": "The uses he lists are much broader, including safety research, security and monitoring." },
+        { "id": "c", "text": "Releasing systems early so the public can find the problems.", "feedback": "He says the opposite about timing: hold back until there is enough confidence the system is safe." },
+        { "id": "d", "text": "Holding back until a system is unlikely to cause catastrophe, then deploying it with urgency to help reduce the risk from less careful actors.", "correct": true, "feedback": "Yes. Safe systems could help with alignment research, security and monitoring, and could make it harder for unsafe ones to do harm." }
+      ],
+      "ifMissed": { "revisit": "The section on defensive deployment, near the end." }
+    }
+  ]
+}
