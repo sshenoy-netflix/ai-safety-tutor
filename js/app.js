@@ -210,7 +210,7 @@ function renderCoreReading(id) {
     el(
       'div',
       { class: 'summary' },
-      el('span', { class: 'tag' }, 'Our summary'),
+      el('span', { class: 'tag' }, 'Summary by Claude'),
       el('p', {}, reading.summary)
     ),
     el(

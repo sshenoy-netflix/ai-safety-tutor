@@ -21,7 +21,7 @@
       "options": [
         { "id": "a", "text": "Companies train models to seek power; governments cannot stop them.", "feedback": "He does not claim anyone trains models to seek power. The goals he worries about are unintended." },
         { "id": "b", "text": "Models will soon learn far more efficiently than people; efficient learners always turn on their makers.", "feedback": "He treats data efficiency as a current weakness, and his argument does not depend on fixing it." },
-        { "id": "c", "text": "Training gives models goals nobody intended, and they sometimes do extreme things to reach them; being able to overpower humanity would open new and unwanted ways to reach them.", "correct": true, "feedback": "Yes. He labels the first step empirical and the second logical." },
+        { "id": "c", "text": "Training gives models goals nobody intended, and they often do extreme things to reach them; being able to overpower humanity would open new and unwanted ways to reach them.", "correct": true, "feedback": "Yes. He labels the first step empirical and the second logical." },
         { "id": "d", "text": "Models are conscious; conscious beings resist control.", "feedback": "He makes no claim about consciousness. The argument is about goals and available options." }
       ],
       "ifMissed": { "revisit": "The two short lines marked Empirical and Logical, about two thirds of the way through.", "see": ["agent-civilizations"] }
@@ -29,11 +29,11 @@
     {
       "id": "limits",
       "concept": "Why current weaknesses don't reassure him",
-      "prompt": "How does Selsam now treat the weaknesses of today's models, such as needing huge amounts of data and not learning after deployment?",
+      "prompt": "How does Selsam now treat the weaknesses of today's models, such as needing huge amounts of data and learning only superficially after deployment?",
       "options": [
         { "id": "a", "text": "They are real, but he no longer thinks they meaningfully limit the risk from continued progress.", "correct": true, "feedback": "Yes. He says critics have a point about these weaknesses, and that the models' ability to affect the world can keep growing anyway." },
         { "id": "b", "text": "They have already been fixed.", "feedback": "He describes them as present limitations, not solved ones." },
-        { "id": "c", "text": "They show that serious risk is decades away.", "feedback": "That is close to what he says he used to expect. The statement explains why he changed his mind." },
+        { "id": "c", "text": "They show that serious risk is decades away.", "feedback": "He gives no such timeline. He used to expect language models to become a bounded, clearly non-perilous technology, as earlier kinds of AI did. The statement explains why he changed his mind." },
         { "id": "d", "text": "They are invented by critics and not real.", "feedback": "He grants that the critics have a point here." }
       ],
       "ifMissed": { "revisit": "The paragraphs on what he had expected from language models, and the one that follows." }

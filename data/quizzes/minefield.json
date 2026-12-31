@@ -41,11 +41,11 @@
     {
       "id": "incentives",
       "concept": "Why commercial incentives fall short",
-      "prompt": "Why does he think normal commercial incentives will not produce the actions he lists?",
+      "prompt": "Why does he think normal commercial incentives will not push toward many of the actions he lists?",
       "options": [
-        { "id": "a", "text": "Companies do not care about safety at all.", "feedback": "He expects well-meaning companies to do a lot of safety work. His claim is that it may be the wrong kind or not enough." },
+        { "id": "a", "text": "Companies do not care about safety at all.", "feedback": "He says well-meaning companies might do a lot of safety work. His claim is that it may be the wrong kind or not enough." },
         { "id": "b", "text": "Safety work is illegal under competition law.", "feedback": "He notes only that cooperation between rivals would need careful design to avoid antitrust problems." },
-        { "id": "c", "text": "Making a system safe enough to sell is much less work than making it robustly safe, and markets do not reward things like avoiding races or security against state-level theft.", "correct": true, "feedback": "Yes. Several of the measures require giving up some chance of winning for everyone's benefit." },
+        { "id": "c", "text": "Making a system safe enough to sell could be much less work than making it robustly safe, and commercial incentives may not be enough for things like avoiding races or security against state-level theft.", "correct": true, "feedback": "Yes. Several of the measures require giving up some chance of winning for everyone's benefit." },
         { "id": "d", "text": "Customers prefer dangerous products.", "feedback": "He does not argue this." }
       ],
       "ifMissed": { "revisit": "The sections on avoiding races and on selective information sharing.", "see": ["run-ethically"] }

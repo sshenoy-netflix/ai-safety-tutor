@@ -8,11 +8,14 @@ It is a work sample for the SPAR project
 [Building an AI Safety Context Platform](https://sparai.org/projects/sp27/spar_project_01m9w2t0nteewvbj1nyj0kh6vy).
 It is not affiliated with BlueDot Impact.
 
+This page was my idea, and I built it with Claude Code. Claude wrote the code,
+the summaries and the quiz questions.
+
 ## What it does
 
 - **Lists the unit's readings** with a link to each original: four core
   readings and the further and optional ones, grouped as on the course page.
-- **Reads aloud** with the browser's built-in speech: our own short summary
+- **Reads aloud** with the browser's built-in speech: a short summary
   of each core reading, and any text you paste in.
 - **Quizzes you** on each core reading, with feedback on every answer.
 - **Suggests what to read next** from the answers you got wrong.
@@ -29,15 +32,16 @@ to a next reading.
 ## Choices worth knowing about
 
 - **No reading text is copied.** The repo and the page hold titles, authors,
-  links, our own summaries and our own questions. To listen to a full
+  links, and summaries and questions written by Claude. To listen to a full
   reading, open the original and paste it into the page.
 - **Pasted text stays in the browser.** It is spoken on the device and is
   never saved or sent anywhere. The only things saved (in `localStorage`)
   are quiz answers and the chosen voice and speed.
 - **No server, no API keys, no build step.** Plain HTML, CSS and JavaScript
   modules that GitHub Pages can serve as they are.
-- **The quiz is written in advance.** Summaries and questions for the four
-  core readings were written after reading each one in full (December 2026).
+- **The quiz is written in advance.** Claude wrote the summaries and
+  questions for the four core readings after reading each one in full
+  (December 2026).
   The further and optional readings were not read: they are listed by title
   and author only, and when the page suggests one it says the suggestion
   comes from the course's own grouping.
